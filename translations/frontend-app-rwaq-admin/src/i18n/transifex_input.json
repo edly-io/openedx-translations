@@ -1067,6 +1067,10 @@
     "defaultMessage": "Search by name or email…",
     "description": "rwaq.admin.courses.userPicker.placeholder"
   },
+  "rwaq.admin.courses.userPicker.searchError": {
+    "defaultMessage": "Could not search users. Try again.",
+    "description": "rwaq.admin.courses.userPicker.searchError"
+  },
   "rwaq.admin.courses.userPicker.typeToSearch": {
     "defaultMessage": "Type to search for a user",
     "description": "rwaq.admin.courses.userPicker.typeToSearch"
@@ -5515,5 +5519,61 @@
   "rwaq.admin.enrollmentCodes.usage.backToCodes": {
     "defaultMessage": "Back to enrollment codes",
     "description": "rwaq.admin.enrollmentCodes.usage.backToCodes"
+  },
+  "rwaq.admin.categories.permissionDenied": {
+    "defaultMessage": "You do not have permission to perform this action.",
+    "description": "rwaq.admin.categories.permissionDenied"
+  },
+  "rwaq.admin.enrollmentCodes.forbiddenV2": {
+    "defaultMessage": "You do not have access to {siteName} enrollment codes.",
+    "description": "rwaq.admin.enrollmentCodes.forbiddenV2"
+  },
+  "rwaq.admin.organizations.permissionDenied": {
+    "defaultMessage": "You do not have permission to perform this action.",
+    "description": "rwaq.admin.organizations.permissionDenied"
+  },
+  "rwaq.admin.payments.forbiddenV2": {
+    "defaultMessage": "You do not have access to {siteName} Orders & Payments.",
+    "description": "rwaq.admin.payments.forbiddenV2"
+  },
+  "rwaq.admin.programs.learners.unenroll.partial.v2": {
+    "defaultMessage": "Unenrolled {name} from the program. Could not remove the learner from these courses: {courses}",
+    "description": "rwaq.admin.programs.learners.unenroll.partial.v2"
+  },
+  "rwaq.admin.shell.accessDeniedBodyV2": {
+    "defaultMessage": "You do not have access to the admin panel. Contact a platform administrator if you need access.",
+    "description": "rwaq.admin.shell.accessDeniedBodyV2"
+  },
+  "rwaq.admin.shell.missingEndpointBody": {
+    "defaultMessage": "The admin service is not available on this server. Contact a platform administrator and try again later.",
+    "description": "rwaq.admin.shell.missingEndpointBody"
+  },
+  "rwaq.admin.topbar.role.learner": {
+    "defaultMessage": "Learner",
+    "description": "rwaq.admin.topbar.role.learner"
+  },
+  "rwaq.admin.topbar.role.orgAdmin": {
+    "defaultMessage": "Organization admin",
+    "description": "rwaq.admin.topbar.role.orgAdmin"
+  },
+  "rwaq.admin.topbar.role.superuser": {
+    "defaultMessage": "Superuser",
+    "description": "rwaq.admin.topbar.role.superuser"
+  },
+  "rwaq.admin.users.descriptionOrg": {
+    "defaultMessage": "Learners, instructors and staff enrolled in or assigned to your organizations' courses and programs.",
+    "description": "rwaq.admin.users.descriptionOrg"
+  },
+  "rwaq.admin.users.permissionDenied": {
+    "defaultMessage": "You do not have permission to perform this action.",
+    "description": "rwaq.admin.users.permissionDenied"
+  },
+  "rwaq.admin.users.privilegedReadOnly": {
+    "defaultMessage": "Only a superuser can change this user.",
+    "description": "rwaq.admin.users.privilegedReadOnly"
+  },
+  "rwaq.admin.users.titleOrg": {
+    "defaultMessage": "Users in your organizations",
+    "description": "rwaq.admin.users.titleOrg"
   }
 }

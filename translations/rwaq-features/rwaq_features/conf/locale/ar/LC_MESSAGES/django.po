@@ -1341,3 +1341,33 @@ msgstr "معرّف الاشتراك"
 
 msgid "User courses"
 msgstr "مساقات المستخدم"
+
+msgid "You do not administer this course's organization."
+msgstr "ليس لديك صلاحية إدارة مؤسسة هذا المساق."
+
+msgid "Only platform admins can change whether a course is hidden from the catalog."
+msgstr "لا يمكن لغير مشرفي المنصة تغيير إخفاء المساق من الكتالوج."
+
+msgid "Only staff can set a course or program to the subscription type, or change it from there."
+msgstr "لا يمكن لغير الطاقم تعيين المساق أو البرنامج على نوع الاشتراك أو تغييره منه."
+
+msgid "Only platform admins can change this program setting."
+msgstr "لا يمكن لغير مشرفي المنصة تغيير هذا الإعداد في البرنامج."
+
+msgid "You do not administer this organization."
+msgstr "ليس لديك صلاحية إدارة هذه المؤسسة."
+
+msgid "An Admin must retain global staff access."
+msgstr "يجب أن يحتفظ المشرف بصلاحية الطاقم العام."
+
+msgid "Enter an email address."
+msgstr "أدخل عنوان البريد الإلكتروني."
+
+msgid "No account has this email."
+msgstr "لا يوجد حساب بهذا البريد الإلكتروني."
+
+msgid "Invalid course identifier."
+msgstr "معرّف المساق غير صالح."
+
+msgid "Could not remove the learner from this course."
+msgstr "تعذّرت إزالة المتعلم من هذا المساق."

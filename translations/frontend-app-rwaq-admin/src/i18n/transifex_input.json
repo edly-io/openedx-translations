@@ -1067,6 +1067,10 @@
     "defaultMessage": "Search by name or email…",
     "description": "rwaq.admin.courses.userPicker.placeholder"
   },
+  "rwaq.admin.courses.userPicker.searchError": {
+    "defaultMessage": "Could not search users. Try again.",
+    "description": "rwaq.admin.courses.userPicker.searchError"
+  },
   "rwaq.admin.courses.userPicker.typeToSearch": {
     "defaultMessage": "Type to search for a user",
     "description": "rwaq.admin.courses.userPicker.typeToSearch"

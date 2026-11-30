@@ -266,6 +266,7 @@
   "rwaq.admin.courses.userPicker.clear": "مسح",
   "rwaq.admin.courses.userPicker.noResults": "لا يوجد مستخدمون مطابقون لـ \"{query}\"",
   "rwaq.admin.courses.userPicker.placeholder": "البحث بالاسم أو البريد الإلكتروني…",
+  "rwaq.admin.courses.userPicker.searchError": "تعذّر البحث عن المستخدمين. حاول مرة أخرى.",
   "rwaq.admin.courses.userPicker.typeToSearch": "اكتب للبحث عن مستخدم",
   "rwaq.admin.courses.viewAriaLabel": "عرض {courseName}",
   "rwaq.admin.csvDownload.download": "تنزيل CSV",
@@ -1582,9 +1583,9 @@
   "rwaq.admin.shell.missingEndpointBody": "خدمة لوحة المشرف غير متاحة على هذا الخادم. تواصل مع مشرف المنصة وحاول مرة أخرى لاحقًا.",
   "rwaq.admin.topbar.role.learner": "متعلم",
   "rwaq.admin.topbar.role.orgAdmin": "مشرف المؤسسة",
-  "rwaq.admin.topbar.role.superuser": "مشرف خارق",
+  "rwaq.admin.topbar.role.superuser": "مستخدم خارق",
   "rwaq.admin.users.descriptionOrg": "المتعلمون والمدرّسون والطاقم المسجَّلون في مساقات وبرامج مؤسساتك أو المعيَّنون لها.",
   "rwaq.admin.users.permissionDenied": "ليس لديك صلاحية لتنفيذ هذا الإجراء.",
-  "rwaq.admin.users.privilegedReadOnly": "لا يمكن تغيير هذا المستخدم إلا من قبل مشرف خارق.",
+  "rwaq.admin.users.privilegedReadOnly": "لا يمكن تغيير هذا المستخدم إلا من قبل مستخدم خارق.",
   "rwaq.admin.users.titleOrg": "المستخدمون في مؤسساتك"
 }

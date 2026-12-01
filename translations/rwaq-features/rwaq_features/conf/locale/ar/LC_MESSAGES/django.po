@@ -1416,7 +1416,7 @@ msgid "Program enrollment: %(program)s"
 msgstr "التسجيل في البرنامج: %(program)s"
 
 msgid "You are enrolled in %(program)s."
-msgstr "تم تسجيلك في برنامج %(program)s."
+msgstr "تم تسجيلك في %(program)s."
 
 msgid "Register for a program: %(program)s"
 msgstr "سجّل في البرنامج: %(program)s"
@@ -1484,7 +1484,7 @@ msgstr "انسحب"
 msgid "You have been enrolled in %(program_name)s"
 msgstr "تم تسجيلك في %(program_name)s"
 
-msgid "You have been registered for the program %(program_name)s"
+msgid "You have been registered for %(program_name)s"
 msgstr "تم تسجيلك في %(program_name)s"
 
 msgid ""

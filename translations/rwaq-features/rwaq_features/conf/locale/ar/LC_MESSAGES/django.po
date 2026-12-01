@@ -58,6 +58,18 @@ msgstr "متوسط المساقات المجتازة لكل متعلم"
 msgid "Certificate Issue Date"
 msgstr "تاريخ إصدار الشهادة"
 
+msgid "Certificate verification URL"
+msgstr "رابط التحقق من الشهادة"
+
+msgid "Marketing site URL"
+msgstr "رابط الصفحة على الموقع التسويقي"
+
+msgid "Program certificate verification URL"
+msgstr "رابط التحقق من شهادة البرنامج"
+
+msgid "Studio URL"
+msgstr "رابط الاستوديو"
+
 msgid "Certificate offered"
 msgstr "الشهادة متاحة"
 

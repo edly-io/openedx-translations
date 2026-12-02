@@ -2827,6 +2827,10 @@
     "defaultMessage": "LMS",
     "description": "rwaq.admin.topbar.learnerDashboard"
   },
+  "rwaq.admin.topbar.learningPlatform": {
+    "defaultMessage": "Learner Dashboard",
+    "description": "rwaq.admin.topbar.learningPlatform"
+  },
   "rwaq.admin.topbar.logout": {
     "defaultMessage": "Log out",
     "description": "rwaq.admin.topbar.logout"

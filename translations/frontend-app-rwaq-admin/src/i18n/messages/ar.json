@@ -384,6 +384,7 @@
   "rwaq.admin.dashboard.series.certificates": "الشهادات",
   "rwaq.admin.dashboard.series.enrollments": "التسجيلات",
   "rwaq.admin.dashboard.series.registrations": "التسجيلات",
+  "rwaq.admin.dashboard.stillPreparing": "لا يزال تجهيز الأرقام جارياً. حاول مرة أخرى بعد بضع دقائق.",
   "rwaq.admin.dashboard.title": "لوحة التحكم",
   "rwaq.admin.dashboard.today": "اليوم",
   "rwaq.admin.dashboard.topCourses.colEnrollments": "التسجيلات",

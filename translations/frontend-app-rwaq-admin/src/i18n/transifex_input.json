@@ -1503,7 +1503,10 @@
     "defaultMessage": "Registrations",
     "description": "rwaq.admin.dashboard.series.registrations"
   },
-  "rwaq.admin.dashboard.stillPreparing": "The figures are still being prepared. Try again in a few minutes.",
+  "rwaq.admin.dashboard.stillPreparing": {
+    "defaultMessage": "The figures are still being prepared. Try again in a few minutes.",
+    "description": "rwaq.admin.dashboard.stillPreparing"
+  },
   "rwaq.admin.dashboard.title": {
     "defaultMessage": "Dashboard",
     "description": "rwaq.admin.dashboard.title"

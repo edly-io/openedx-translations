@@ -1431,6 +1431,10 @@
     "defaultMessage": "Top 10 Organizations by enrollment",
     "description": "rwaq.admin.dashboard.orgs.title"
   },
+  "rwaq.admin.dashboard.preparing": {
+    "defaultMessage": "Preparing figures. The first time this can take a few minutes.",
+    "description": "rwaq.admin.dashboard.preparing"
+  },
   "rwaq.admin.dashboard.preset.allTime": {
     "defaultMessage": "All time",
     "description": "rwaq.admin.dashboard.preset.allTime"
@@ -1498,6 +1502,10 @@
   "rwaq.admin.dashboard.series.registrations": {
     "defaultMessage": "Registrations",
     "description": "rwaq.admin.dashboard.series.registrations"
+  },
+  "rwaq.admin.dashboard.stillPreparing": {
+    "defaultMessage": "The figures are still being prepared. Try again in a few minutes.",
+    "description": "rwaq.admin.dashboard.stillPreparing"
   },
   "rwaq.admin.dashboard.title": {
     "defaultMessage": "Dashboard",

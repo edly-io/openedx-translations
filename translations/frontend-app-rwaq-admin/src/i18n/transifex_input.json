@@ -1455,6 +1455,10 @@
     "defaultMessage": "Top 10 Organizations by enrollment",
     "description": "rwaq.admin.dashboard.orgs.title"
   },
+  "rwaq.admin.dashboard.preparing": {
+    "defaultMessage": "Preparing figures. The first time this can take a few minutes.",
+    "description": "rwaq.admin.dashboard.preparing"
+  },
   "rwaq.admin.dashboard.preset.allTime": {
     "defaultMessage": "All time",
     "description": "rwaq.admin.dashboard.preset.allTime"

@@ -366,6 +366,7 @@
   "rwaq.admin.dashboard.orgs.colEnrollments": "التسجيلات",
   "rwaq.admin.dashboard.orgs.colName": "المؤسسة",
   "rwaq.admin.dashboard.orgs.title": "المؤسسات حسب التسجيل",
+  "rwaq.admin.dashboard.preparing": "جارٍ تجهيز الأرقام. قد يستغرق ذلك بضع دقائق في المرة الأولى.",
   "rwaq.admin.dashboard.preset.allTime": "كل الوقت",
   "rwaq.admin.dashboard.preset.custom": "مخصص",
   "rwaq.admin.dashboard.preset.last12Months": "آخر 12 شهرًا",

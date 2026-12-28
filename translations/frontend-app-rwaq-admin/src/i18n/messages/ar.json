@@ -992,7 +992,7 @@
   "rwaq.admin.payments.col.source": "المصدر",
   "rwaq.admin.payments.col.paymentMethod": "طريقة الدفع",
   "rwaq.admin.payments.info.col.paymentMethod": "الطريقة التي دفع بها المشتري، مثل مدى أو فيزا أو ماستركارد. الطلبات التي وصلت قبل تسجيل هذه المعلومة تعرض اسم بوابة الدفع.",
-  "rwaq.admin.payments.info.col.order": "رقم طلب ووردبريس. المنح من المشرف ليس لها طلب في ووردبريس وتظهر بعنوان «طلب منح من المشرف».",
+  "rwaq.admin.payments.info.col.order": "رقم طلب ووردبريس. الطلب الذي ليس له رقم، مثل تسجيل المشرف، يظهر بعنوان «طلب منح من المشرف».",
   "rwaq.admin.payments.info.col.date": "وقت دفع الطلب بالتوقيت العالمي المنسق (UTC). تعتمد عوامل تصفية النطاق الزمني على أيام UTC.",
   "rwaq.admin.payments.info.col.buyer": "المتعلم الذي قدّم الطلب. انقر لفتح ملفه الشخصي.",
   "rwaq.admin.payments.info.col.courses": "العناصر هي المساقات والبرامج في الطلب. طلب يحتوي على 3 مساقات يُحتسب 3 عناصر.",

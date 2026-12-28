@@ -5688,6 +5688,10 @@
     "defaultMessage": "Learners are still being processed. If you close now, the remaining learners are not sent and you will not see the results.",
     "description": "rwaq.admin.payments.grant.close-warning"
   },
+  "rwaq.admin.payments.grant.grant-id": {
+    "defaultMessage": "Grant ID",
+    "description": "rwaq.admin.payments.grant.grant-id"
+  },
   "rwaq.admin.payments.grant.open": {
     "defaultMessage": "Grant subscription",
     "description": "rwaq.admin.payments.grant.open"

@@ -1647,6 +1647,7 @@
   "rwaq.admin.programs.learners.courseEnrollmentFailed": "تعذّر التسجيل في المساق: {course}",
   "rwaq.admin.enrollmentCodes.uses.redeemed": "فعّل الرمز",
   "rwaq.admin.enrollmentCodes.uses.joinedThrough": "انضم عبر الرمز نفسه",
+  "rwaq.admin.payments.grant.grant-id": "معرّف المنحة",
   "rwaq.admin.payments.grant.open": "منح اشتراك",
   "rwaq.admin.payments.grant.title": "منح اشتراك",
   "rwaq.admin.payments.grant.help": "يحصل المتعلمون على الاشتراك مجانًا وتصلهم رسالة بريد إلكتروني بذلك. ينتهي الاشتراك في تاريخ انتهائه ولا يتجدد، ولا يسجّلهم في أي مساق.",

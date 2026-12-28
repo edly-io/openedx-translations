@@ -5660,6 +5660,10 @@
     "defaultMessage": "Joined through the same code",
     "description": "rwaq.admin.enrollmentCodes.uses.joinedThrough"
   },
+  "rwaq.admin.payments.grant.grant-id": {
+    "defaultMessage": "Grant ID",
+    "description": "rwaq.admin.payments.grant.grant-id"
+  },
   "rwaq.admin.payments.grant.open": {
     "defaultMessage": "Grant subscription",
     "description": "rwaq.admin.payments.grant.open"

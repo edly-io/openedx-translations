@@ -1023,3 +1023,31 @@ msgstr ""
 
 msgid "Typed the code here"
 msgstr ""
+
+msgid "No email addresses provided."
+msgstr ""
+
+#, python-format
+msgid "Grant a subscription to at most %(max)s learners at a time."
+msgstr ""
+
+msgid "The connection to WordPress is not configured."
+msgstr ""
+
+msgid "WordPress can't be reached. Try again later."
+msgstr ""
+
+msgid "Subscriptions are switched off on WordPress."
+msgstr ""
+
+msgid "This package is no longer available."
+msgstr ""
+
+msgid "Subscriptions are not ready on WordPress."
+msgstr ""
+
+msgid "This subscription was paid for, so it can't be revoked here."
+msgstr ""
+
+msgid "WordPress refused the request."
+msgstr ""

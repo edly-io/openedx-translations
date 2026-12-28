@@ -1541,3 +1541,31 @@ msgid ""
 msgstr ""
 "لإيقاف تلقي رسائل البريد الإلكتروني من هذا النوع، يمكنك تحديث إعدادات البريد "
 "الإلكتروني للبرنامج هنا: %(preferences_url)s"
+
+msgid "No email addresses provided."
+msgstr "لم تُدخل أي عناوين بريد إلكتروني."
+
+#, python-format
+msgid "Grant a subscription to at most %(max)s learners at a time."
+msgstr "لا يمكن منح الاشتراك لأكثر من %(max)s متعلمًا في المرة الواحدة."
+
+msgid "The connection to WordPress is not configured."
+msgstr "لم يتم إعداد الاتصال بووردبريس."
+
+msgid "WordPress can't be reached. Try again later."
+msgstr "تعذّر الوصول إلى ووردبريس. حاول مرة أخرى لاحقًا."
+
+msgid "Subscriptions are switched off on WordPress."
+msgstr "الاشتراكات متوقفة في ووردبريس."
+
+msgid "This package is no longer available."
+msgstr "لم تعد هذه الباقة متاحة."
+
+msgid "Subscriptions are not ready on WordPress."
+msgstr "الاشتراكات غير جاهزة في ووردبريس."
+
+msgid "This subscription was paid for, so it can't be revoked here."
+msgstr "هذا الاشتراك مدفوع، لذلك لا يمكن سحبه من هنا."
+
+msgid "WordPress refused the request."
+msgstr "رفض ووردبريس الطلب."

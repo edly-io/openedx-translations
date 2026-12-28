@@ -3937,7 +3937,7 @@
     "description": "rwaq.admin.payments.info.col.paymentMethod"
   },
   "rwaq.admin.payments.info.col.order": {
-    "defaultMessage": "The WordPress order ID. Admin grants have no WordPress order and show as Admin grant order.",
+    "defaultMessage": "The WordPress order ID. An order without one, such as an admin enrollment, shows as Admin grant order.",
     "description": "rwaq.admin.payments.info.col.order"
   },
   "rwaq.admin.payments.info.col.date": {
@@ -5659,6 +5659,10 @@
   "rwaq.admin.enrollmentCodes.uses.joinedThrough": {
     "defaultMessage": "Joined through the same code",
     "description": "rwaq.admin.enrollmentCodes.uses.joinedThrough"
+  },
+  "rwaq.admin.payments.grant.grant-id": {
+    "defaultMessage": "Grant ID",
+    "description": "rwaq.admin.payments.grant.grant-id"
   },
   "rwaq.admin.payments.grant.open": {
     "defaultMessage": "Grant subscription",

@@ -1569,3 +1569,9 @@ msgstr "هذا الاشتراك مدفوع، لذلك لا يمكن سحبه م�
 
 msgid "WordPress refused the request."
 msgstr "رفض ووردبريس الطلب."
+
+msgid "This learner has no active subscription."
+msgstr "ليس لدى هذا المتعلم اشتراك نشط."
+
+msgid "No active account uses this email address."
+msgstr "لا يوجد حساب نشط يستخدم عنوان البريد الإلكتروني هذا."

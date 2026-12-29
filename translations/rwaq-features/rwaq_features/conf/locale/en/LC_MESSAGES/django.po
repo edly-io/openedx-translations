@@ -1051,3 +1051,9 @@ msgstr ""
 
 msgid "WordPress refused the request."
 msgstr ""
+
+msgid "This learner has no active subscription."
+msgstr ""
+
+msgid "No active account uses this email address."
+msgstr ""

@@ -1075,6 +1075,10 @@
     "defaultMessage": "Courses",
     "description": "rwaq.admin.courses.title"
   },
+  "rwaq.admin.picker.noSubscription": {
+    "defaultMessage": "This learner has no active subscription. Grant them one first.",
+    "description": "Tooltip on a learner or course that cannot be picked because the learner has no Rwaq subscription"
+  },
   "rwaq.admin.courses.userPicker.clear": {
     "defaultMessage": "Clear",
     "description": "rwaq.admin.courses.userPicker.clear"

@@ -3040,7 +3040,7 @@
   "course-authoring.schedule-section.pricing.category-subscription.description": "Learners reach this course through the Rwaq subscription. It has no price of its own.",
   "course-authoring.studio-home.courses.tab.pricing-filter-menu.subscription": "Part of Subscription",
   "programs.detail.field.pricing.subscription": "Part of Subscription",
-  "programs.enrollment.subscription-note": "Learners join this program through their Rwaq subscription.",
+  "programs.enrollment.subscription-note": "Only a superadmin can enroll learners into a subscription program.",
   "programs.detail.field.pricing.free.description": "Learners enroll at no cost.",
   "programs.detail.field.pricing.paid.description": "Sold at the price set below.",
   "programs.detail.field.pricing.subscription.description": "Learners reach this program through the Rwaq subscription. It has no price of its own.",
@@ -3069,6 +3069,7 @@
   "programs.courses.modal.list-hint": "Only Program-only courses that are not in another program are listed.",
   "programs.enrollment.paid-admin-only": "This is a paid program. Only Rwaq admins can enroll learners into it.",
   "programs.enrollment.modal.reason": "Reason (optional)",
+  "programs.enrollment.modal.no-subscription": "This learner has no active subscription. Grant them one from the Rwaq admin panel first.",
   "programs.enrollment.modal.reason-help": "For a paid program, kept with the learner's enrollment record.",
   "course-authoring.schedule-section.pricing.price-with-vat": {
     "defaultMessage": "Learner pays {amount} {currency} including {rate}% {label}",

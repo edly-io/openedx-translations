@@ -275,6 +275,7 @@
   "rwaq.admin.courses.userPicker.noResults": "لا يوجد مستخدمون مطابقون لـ \"{query}\"",
   "rwaq.admin.courses.userPicker.placeholder": "البحث بالاسم أو البريد الإلكتروني…",
   "rwaq.admin.courses.userPicker.typeToSearch": "اكتب للبحث عن مستخدم",
+  "rwaq.admin.picker.noSubscription": "ليس لدى هذا المتعلم اشتراك نشط. امنحه اشتراكًا أولًا.",
   "rwaq.admin.courses.viewAriaLabel": "عرض {courseName}",
   "rwaq.admin.csvDownload.download": "تنزيل CSV",
   "rwaq.admin.csvDownload.downloading": "جارٍ التنزيل…",

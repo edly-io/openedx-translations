@@ -4524,21 +4524,9 @@
     "defaultMessage": "Show details",
     "description": "rwaq.admin.dataTable.expandColumn"
   },
-  "rwaq.admin.courseDetail.enrollments.subscriptionNote": {
-    "defaultMessage": "Learners join this course through their Rwaq subscription.",
-    "description": "rwaq.admin.courseDetail.enrollments.subscriptionNote"
-  },
   "rwaq.admin.courseDetail.enrollments.programOnlyNote": {
     "defaultMessage": "This course is offered only through its program. Enroll the learner in the program instead.",
     "description": "rwaq.admin.courseDetail.enrollments.programOnlyNote"
-  },
-  "rwaq.admin.users.enrollments.subscriptionNote": {
-    "defaultMessage": "Managed by the learner's subscription",
-    "description": "rwaq.admin.users.enrollments.subscriptionNote"
-  },
-  "rwaq.admin.users.enroll.subscriptionCourse": {
-    "defaultMessage": "Part of the Rwaq subscription. Learners join it through their subscription.",
-    "description": "rwaq.admin.users.enroll.subscriptionCourse"
   },
   "rwaq.admin.users.enroll.programOnlyCourse": {
     "defaultMessage": "Program-only course. Enroll the learner in its program instead.",
@@ -4551,10 +4539,6 @@
   "rwaq.admin.users.stats.notStarted.info": {
     "defaultMessage": "Active courses where the user has completed no block and has not passed.",
     "description": "rwaq.admin.users.stats.notStarted.info"
-  },
-  "rwaq.admin.programs.learners.subscriptionNote": {
-    "defaultMessage": "Learners join and leave this program through their Rwaq subscription.",
-    "description": "rwaq.admin.programs.learners.subscriptionNote"
   },
   "rwaq.admin.programs.pricing.free-description": {
     "defaultMessage": "Learners enroll at no cost.",

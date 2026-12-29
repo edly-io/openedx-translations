@@ -5652,6 +5652,10 @@
     "defaultMessage": "Grant ID",
     "description": "rwaq.admin.payments.grant.grant-id"
   },
+  "rwaq.admin.payments.grant.invalid-format": {
+    "string": "Not a valid email: {emails}",
+    "description": "rwaq.admin.payments.grant.invalid-format"
+  },
   "rwaq.admin.payments.grant.open": {
     "defaultMessage": "Grant subscription",
     "description": "rwaq.admin.payments.grant.open"

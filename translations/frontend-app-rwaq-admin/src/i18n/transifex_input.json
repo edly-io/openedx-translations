@@ -1075,6 +1075,10 @@
     "defaultMessage": "Courses",
     "description": "rwaq.admin.courses.title"
   },
+  "rwaq.admin.picker.noSubscription": {
+    "defaultMessage": "This learner has no active subscription. Grant them one first.",
+    "description": "Tooltip on a learner or course that cannot be picked because the learner has no Rwaq subscription"
+  },
   "rwaq.admin.courses.userPicker.clear": {
     "defaultMessage": "Clear",
     "description": "rwaq.admin.courses.userPicker.clear"
@@ -3789,7 +3793,7 @@
     "description": "rwaq.admin.payments.info.ordersTab"
   },
   "rwaq.admin.payments.how.orders": {
-    "defaultMessage": "Net sales are the price after coupons, before VAT. Total collected adds the VAT. Purchases are WordPress payments. Admin grants are free enrollments with no amounts.",
+    "defaultMessage": "Net sales are the price after coupons, before VAT. Total collected adds the VAT. Purchases are WordPress payments. Admin grants are free enrollments and subscriptions with no amounts.",
     "description": "rwaq.admin.payments.how.orders"
   },
   "rwaq.admin.payments.sort": {
@@ -3897,7 +3901,7 @@
     "description": "rwaq.admin.payments.col.source"
   },
   "rwaq.admin.payments.info.col.order": {
-    "defaultMessage": "The WordPress order ID. Admin grants have no WordPress order and show as Admin grant order.",
+    "defaultMessage": "The WordPress order ID. An order without one, such as an admin enrollment, shows as Admin grant order.",
     "description": "rwaq.admin.payments.info.col.order"
   },
   "rwaq.admin.payments.info.col.date": {
@@ -3937,7 +3941,7 @@
     "description": "rwaq.admin.payments.info.col.orderPaidPartner"
   },
   "rwaq.admin.payments.info.col.source": {
-    "defaultMessage": "Purchase is a WordPress payment. Admin grant is a free enrollment by an admin, with no amounts.",
+    "defaultMessage": "Purchase is a WordPress payment. Admin grant is a free enrollment or subscription given by an admin, with no amounts.",
     "description": "rwaq.admin.payments.info.col.source"
   },
   "rwaq.admin.payments.orders.admin": {
@@ -4480,29 +4484,13 @@
     "defaultMessage": "Show details",
     "description": "rwaq.admin.dataTable.expandColumn"
   },
-  "rwaq.admin.courseDetail.enrollments.subscriptionNote": {
-    "defaultMessage": "Learners join this course through their Rwaq subscription.",
-    "description": "rwaq.admin.courseDetail.enrollments.subscriptionNote"
-  },
   "rwaq.admin.courseDetail.enrollments.programOnlyNote": {
     "defaultMessage": "This course is offered only through its program. Enroll the learner in the program instead.",
     "description": "rwaq.admin.courseDetail.enrollments.programOnlyNote"
   },
-  "rwaq.admin.users.enrollments.subscriptionNote": {
-    "defaultMessage": "Managed by the learner's subscription",
-    "description": "rwaq.admin.users.enrollments.subscriptionNote"
-  },
-  "rwaq.admin.users.enroll.subscriptionCourse": {
-    "defaultMessage": "Part of the Rwaq subscription. Learners join it through their subscription.",
-    "description": "rwaq.admin.users.enroll.subscriptionCourse"
-  },
   "rwaq.admin.users.enroll.programOnlyCourse": {
     "defaultMessage": "Program-only course. Enroll the learner in its program instead.",
     "description": "rwaq.admin.users.enroll.programOnlyCourse"
-  },
-  "rwaq.admin.programs.learners.subscriptionNote": {
-    "defaultMessage": "Learners join and leave this program through their Rwaq subscription.",
-    "description": "rwaq.admin.programs.learners.subscriptionNote"
   },
   "rwaq.admin.programs.pricing.free-description": {
     "defaultMessage": "Learners enroll at no cost.",
@@ -4609,7 +4597,7 @@
     "description": "rwaq.admin.payments.kpi.adminEnrollments"
   },
   "rwaq.admin.payments.info.adminEnrollments": {
-    "defaultMessage": "How many of the orders are free enrollments by an admin. They carry no money, so they add to the Orders count only.",
+    "defaultMessage": "How many of the orders are free enrollments or subscriptions granted by an admin. They carry no money, so they add to the Orders count only.",
     "description": "rwaq.admin.payments.info.adminEnrollments"
   },
   "rwaq.admin.payments.info.gross": {
@@ -5663,5 +5651,237 @@
   "rwaq.admin.stats.activeEnrollmentsPerMonth.title": {
     "defaultMessage": "Active enrollments per month",
     "description": "rwaq.admin.stats.activeEnrollmentsPerMonth.title"
+  },
+  "rwaq.admin.payments.grant.close-anyway": {
+    "defaultMessage": "Close anyway",
+    "description": "rwaq.admin.payments.grant.close-anyway"
+  },
+  "rwaq.admin.payments.grant.emails-help": {
+    "defaultMessage": "Separate addresses with commas, semicolons, spaces or new lines. Up to {max}.",
+    "description": "rwaq.admin.payments.grant.emails-help"
+  },
+  "rwaq.admin.payments.grant.reason-help": {
+    "defaultMessage": "Kept on each learner's order and visible to other admins.",
+    "description": "rwaq.admin.payments.grant.reason-help"
+  },
+  "rwaq.admin.payments.grant.emails": {
+    "defaultMessage": "Learner emails",
+    "description": "rwaq.admin.payments.grant.emails"
+  },
+  "rwaq.admin.payments.grant.result.unknown": {
+    "defaultMessage": "Not confirmed ({count})",
+    "description": "rwaq.admin.payments.grant.result.unknown"
+  },
+  "rwaq.admin.payments.grant.close-warning": {
+    "defaultMessage": "Learners are still being processed. If you close now, the remaining learners are not sent and you will not see the results.",
+    "description": "rwaq.admin.payments.grant.close-warning"
+  },
+  "rwaq.admin.payments.grant.grant-id": {
+    "defaultMessage": "Grant ID",
+    "description": "rwaq.admin.payments.grant.grant-id"
+  },
+  "rwaq.admin.payments.grant.invalid-format": {
+    "string": "Not a valid email: {emails}",
+    "description": "rwaq.admin.payments.grant.invalid-format"
+  },
+  "rwaq.admin.payments.grant.open": {
+    "defaultMessage": "Grant subscription",
+    "description": "rwaq.admin.payments.grant.open"
+  },
+  "rwaq.admin.payments.grant.retry": {
+    "defaultMessage": "Try again",
+    "description": "rwaq.admin.payments.grant.retry"
+  },
+  "rwaq.admin.payments.grant.conflict.refused": {
+    "defaultMessage": "WordPress refused the request. Contact support.",
+    "description": "rwaq.admin.payments.grant.conflict.refused"
+  },
+  "rwaq.admin.payments.grant.code.user-creation-failed": {
+    "defaultMessage": "WordPress could not find or create the account.",
+    "description": "rwaq.admin.payments.grant.code.user-creation-failed"
+  },
+  "rwaq.admin.payments.grant.help": {
+    "defaultMessage": "Learners get the subscription free of charge and an email about it. It ends on its end date and does not renew. It does not enroll them in any course.",
+    "description": "rwaq.admin.payments.grant.help"
+  },
+  "rwaq.admin.payments.grant.package-option": {
+    "defaultMessage": "{name}, {plan}, {price} {currency}",
+    "description": "A subscription package in a dropdown: its name, monthly or yearly, and its price"
+  },
+  "rwaq.admin.payments.grant.packages-loading": {
+    "defaultMessage": "Loading packages…",
+    "description": "rwaq.admin.payments.grant.packages-loading"
+  },
+  "rwaq.admin.payments.grant.over-max": {
+    "defaultMessage": "Grant a subscription to at most {max} learners at a time.",
+    "description": "rwaq.admin.payments.grant.over-max"
+  },
+  "rwaq.admin.payments.grant.result.already-subscribed": {
+    "defaultMessage": "Already subscribed ({count})",
+    "description": "rwaq.admin.payments.grant.result.already-subscribed"
+  },
+  "rwaq.admin.payments.grant.conflict.other": {
+    "defaultMessage": "The request was refused.",
+    "description": "rwaq.admin.payments.grant.conflict.other"
+  },
+  "rwaq.admin.payments.grant.conflict.unavailable": {
+    "defaultMessage": "WordPress can't be reached. Try again later.",
+    "description": "rwaq.admin.payments.grant.conflict.unavailable"
+  },
+  "rwaq.admin.payments.grant.code.other": {
+    "defaultMessage": "WordPress refused this learner ({code}).",
+    "description": "rwaq.admin.payments.grant.code.other"
+  },
+  "rwaq.admin.payments.grant.conflict.not-configured": {
+    "defaultMessage": "The connection to WordPress is not configured.",
+    "description": "rwaq.admin.payments.grant.conflict.not-configured"
+  },
+  "rwaq.admin.payments.grant.conflict.not-a-grant": {
+    "defaultMessage": "This subscription was paid for, so it can't be revoked here.",
+    "description": "rwaq.admin.payments.grant.conflict.not-a-grant"
+  },
+  "rwaq.admin.payments.grant.submit": {
+    "defaultMessage": "Grant",
+    "description": "rwaq.admin.payments.grant.submit"
+  },
+  "rwaq.admin.payments.grant.result.not-sent": {
+    "defaultMessage": "Not sent ({count})",
+    "description": "rwaq.admin.payments.grant.result.not-sent"
+  },
+  "rwaq.admin.payments.grant.progress": {
+    "defaultMessage": "{done} of {total} learners processed",
+    "description": "rwaq.admin.payments.grant.progress"
+  },
+  "rwaq.admin.payments.grant.result.granted": {
+    "defaultMessage": "Granted ({count})",
+    "description": "rwaq.admin.payments.grant.result.granted"
+  },
+  "rwaq.admin.payments.grant.packages-retry": {
+    "defaultMessage": "Load again",
+    "description": "rwaq.admin.payments.grant.packages-retry"
+  },
+  "rwaq.admin.payments.grant.result.failed": {
+    "defaultMessage": "Failed ({count})",
+    "description": "rwaq.admin.payments.grant.result.failed"
+  },
+  "rwaq.admin.payments.grant.code.invalid-email": {
+    "defaultMessage": "This is not a valid email address.",
+    "description": "rwaq.admin.payments.grant.code.invalid-email"
+  },
+  "rwaq.admin.payments.grant.unknown-help": {
+    "defaultMessage": "WordPress did not confirm this learner. They may already have the subscription. Try again to finish.",
+    "description": "rwaq.admin.payments.grant.unknown-help"
+  },
+  "rwaq.admin.payments.grant.code.inactive-account": {
+    "defaultMessage": "The LMS account is not active.",
+    "description": "rwaq.admin.payments.grant.code.inactive-account"
+  },
+  "rwaq.admin.payments.revoke.submit": {
+    "defaultMessage": "Revoke",
+    "description": "rwaq.admin.payments.revoke.submit"
+  },
+  "rwaq.admin.payments.grant.code.save-failed": {
+    "defaultMessage": "WordPress could not save the subscription.",
+    "description": "rwaq.admin.payments.grant.code.save-failed"
+  },
+  "rwaq.admin.payments.grant.code.no-account": {
+    "defaultMessage": "No LMS account has this email.",
+    "description": "rwaq.admin.payments.grant.code.no-account"
+  },
+  "rwaq.admin.payments.grant.conflict.not-ready": {
+    "defaultMessage": "Subscriptions are not ready on WordPress. Contact support.",
+    "description": "rwaq.admin.payments.grant.conflict.not-ready"
+  },
+  "rwaq.admin.payments.grant.recovered": {
+    "defaultMessage": "{details}. Completed from an earlier attempt.",
+    "description": "rwaq.admin.payments.grant.recovered"
+  },
+  "rwaq.admin.payments.grant.conflict.package": {
+    "defaultMessage": "This package is no longer available. Choose another one and try again.",
+    "description": "rwaq.admin.payments.grant.conflict.package"
+  },
+  "rwaq.admin.payments.grant.count": {
+    "defaultMessage": "{count} of {max}",
+    "description": "rwaq.admin.payments.grant.count"
+  },
+  "rwaq.admin.payments.grant.cancel": {
+    "defaultMessage": "Cancel",
+    "description": "rwaq.admin.payments.grant.cancel"
+  },
+  "rwaq.admin.payments.grant.plan-ends": {
+    "defaultMessage": "{plan}, ends {date} (UTC)",
+    "description": "rwaq.admin.payments.grant.plan-ends"
+  },
+  "rwaq.admin.payments.grant.conflict.disabled": {
+    "defaultMessage": "Subscriptions are switched off on WordPress.",
+    "description": "rwaq.admin.payments.grant.conflict.disabled"
+  },
+  "rwaq.admin.payments.revoke.error": {
+    "defaultMessage": "Could not confirm that the subscription was revoked. Try again.",
+    "description": "rwaq.admin.payments.revoke.error"
+  },
+  "rwaq.admin.payments.revoke.success": {
+    "defaultMessage": "The subscription of {learner} was revoked.",
+    "description": "rwaq.admin.payments.revoke.success"
+  },
+  "rwaq.admin.payments.grant.package": {
+    "defaultMessage": "Package",
+    "description": "rwaq.admin.payments.grant.package"
+  },
+  "rwaq.admin.payments.grant.close": {
+    "defaultMessage": "Close",
+    "description": "rwaq.admin.payments.grant.close"
+  },
+  "rwaq.admin.payments.grant.done": {
+    "defaultMessage": "Done",
+    "description": "rwaq.admin.payments.grant.done"
+  },
+  "rwaq.admin.payments.grant.packages-error": {
+    "defaultMessage": "Could not load the packages.",
+    "description": "rwaq.admin.payments.grant.packages-error"
+  },
+  "rwaq.admin.payments.grant.packages-empty": {
+    "defaultMessage": "No subscription package is published on WordPress.",
+    "description": "rwaq.admin.payments.grant.packages-empty"
+  },
+  "rwaq.admin.payments.grant.title": {
+    "defaultMessage": "Grant a subscription",
+    "description": "rwaq.admin.payments.grant.title"
+  },
+  "rwaq.admin.payments.revoke.title": {
+    "defaultMessage": "Revoke subscription",
+    "description": "rwaq.admin.payments.revoke.title"
+  },
+  "rwaq.admin.payments.grant.ends": {
+    "defaultMessage": "Ends {date} (UTC)",
+    "description": "rwaq.admin.payments.grant.ends"
+  },
+  "rwaq.admin.payments.grant.code.invalid-user": {
+    "defaultMessage": "WordPress did not accept the email or username.",
+    "description": "rwaq.admin.payments.grant.code.invalid-user"
+  },
+  "rwaq.admin.payments.revoke.open": {
+    "defaultMessage": "Revoke subscription",
+    "description": "rwaq.admin.payments.revoke.open"
+  },
+  "rwaq.admin.payments.grant.package-select": {
+    "defaultMessage": "Choose a package",
+    "description": "rwaq.admin.payments.grant.package-select"
+  },
+  "rwaq.admin.payments.grant.reason": {
+    "defaultMessage": "Reason",
+    "description": "rwaq.admin.payments.grant.reason"
+  },
+  "rwaq.admin.payments.grant.missing-in-lms": {
+    "defaultMessage": "Already subscribed on WordPress, but the LMS has no live subscription. Check that the order reached the LMS.",
+    "description": "rwaq.admin.payments.grant.missing-in-lms"
+  },
+  "rwaq.admin.payments.revoke.body": {
+    "defaultMessage": "This ends the subscription of {learner} now, here and on WordPress. They lose access to subscription content but stay enrolled in their courses.",
+    "description": "rwaq.admin.payments.revoke.body"
+  },
+  "rwaq.admin.payments.grant.code.out-of-sync": {
+    "defaultMessage": "This grant is live on WordPress but not on the LMS. Contact support.",
+    "description": "rwaq.admin.payments.grant.code.out-of-sync"
   }
 }
